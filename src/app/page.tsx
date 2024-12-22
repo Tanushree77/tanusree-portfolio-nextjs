@@ -2,6 +2,7 @@ import { ContactIcon, Download, Facebook, FileUser, Github, Linkedin, PhoneCallI
 import Image from "next/image";
 import Link from "next/link";
 import Experience from "./components/homepage/experience";
+import Skills from "./components/homepage/skills";
 
 export default function Home() {
   return (
@@ -119,6 +120,9 @@ export default function Home() {
 
       {/* experiences */}
       <Experience />
+
+      {/* Skills */}
+      <Skills/>
       
    
 
